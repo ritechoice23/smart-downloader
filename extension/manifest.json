@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Smart Downloader",
+  "description": "Save permitted YouTube videos as MP4 and track downloads from Chrome.",
+  "version": "1.1.0",
+  "minimum_chrome_version": "127",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqyDvGofJArq63Ig4hRVA9RgFL548SRo6iW2GfwDIf2PcUpSC6sVRWp16IDJe8xdtNbwSqTy6Jc4aGetUAvikJPPx3cKQxAUy5W2Bi16Unm2+vqCDb63xIZQqizlSxEb2KpmN2Kd5T3JBgldXEdKgVwkYERrJ1R7BqZVU5ZnI2t5U337UI3YnP4UDT9OJaPSTlyyATlu4lt74pEQpk2iXC3IgAA+V7BOE6NaHtGGQU82+Q8RoswnMXRAp+BeNZdm5vc2IUbYmbL11uKfJkJ2jyPU84OnGUbBBzqluAIfcW6HREgq96lxpxvs8dSgI/aeCnM07Qjf1BvrwBGoPxLC02wIDAQAB",
+  "permissions": ["nativeMessaging", "storage"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Smart Downloader",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png" }
+  },
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/*"],
+    "js": ["content.js"],
+    "css": ["youtube.css"]
+  }]
+}

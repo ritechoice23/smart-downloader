@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <header>
+    <span class="mark" aria-hidden="true">↓</span>
+    <h1>Smart Downloader</h1>
+  </header>
+  <main>
+    <section aria-labelledby="heading">
+      <div class="status-row">
+        <h2 id="heading">Ready to download</h2>
+        <span id="percent" aria-hidden="true"></span>
+      </div>
+      <p id="title" hidden></p>
+      <progress id="progress" aria-label="Current file download progress" max="100" hidden></progress>
+      <p id="detail">Open a YouTube video and choose <strong>Save MP4</strong>.</p>
+      <p id="announcement" class="sr-only" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>
